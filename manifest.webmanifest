@@ -1,0 +1,18 @@
+{
+  "name": "COACH PROFS — Salim Sami Sleiman",
+  "short_name": "COACH PROFS",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d141b",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
